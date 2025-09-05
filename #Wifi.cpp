@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-#include<cstring>
+#include <string.h>  // use string.h instead of cstring
 
 int main() {
     // Execute the command to get Wi-Fi profiles
@@ -21,8 +21,8 @@ int main() {
             sscanf(line, "    All User Profile     : %255[^\n]", profile);
 
             // Execute the command to get the password for the profile
-            char command[512];n
-            snprintf(command, sizeof(command), "netsh wlan show profile name=\"%s\" key=clear > password.txt", profile);
+            char command[512];
+            sprintf(command, "netsh wlan show profile name=\"%s\" key=clear > password.txt", profile);
             system(command);
 
             // Open the file containing the password
@@ -48,3 +48,4 @@ int main() {
 
     return 0;
 }
+
