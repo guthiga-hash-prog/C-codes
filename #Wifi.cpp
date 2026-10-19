@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
-#include <string.h>  // use string.h instead of cstring
+#include <string.h>  
+// use string.h instead of cstring
 
 int main() {
     // Execute the command to get Wi-Fi profiles
